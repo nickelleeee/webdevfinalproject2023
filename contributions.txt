@@ -1,0 +1,12 @@
+## Contributions for Final Project ##
+
+Contributions from Nicholas Lee
+    -Group Lead
+    -Developed the initial server
+    -All final chat functionality with sockets
+    -Lots of styling
+
+Contributions from Luis Octavo
+    -All final whiteboard functionality with sockets
+    -Debugging
+    -Lots of styling

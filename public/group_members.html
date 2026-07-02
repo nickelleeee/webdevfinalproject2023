@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group members!</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js" 
+    integrity="sha512-STof4xm1wgkfm7heWqFJVn58Hm3EtS31XFaagaa8VMReCXAkQnJZ+jEy8PCC/iT18dFy95WcExNHFTqLyp72eQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script>
+        $(document).ready(function () {
+
+            // Check for click events on the navbar burger icon
+            $(".navbar-burger").click(function () {
+
+                // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                $(".navbar-burger").toggleClass("is-active");
+                $(".navbar-menu").toggleClass("is-active");
+
+            });
+        });
+    </script>
+    <script src="./js/brand.js" defer></script>
+</head>
+<body>
+    <nav class="navbar is-info" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+          <a class="navbar-item">
+            <img id="navbarBrand" src="" alt="logo">
+          </a>
+          <a class="navbar-item">Members:</a>
+          <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" 
+          data-target="project-menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+        <div id="project-menu" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">Back to main page</a>
+            </div>
+        </div>
+    </nav><br>
+
+    <style>
+        td:nth-child(3),
+        th.banner {
+            padding-left: 20px;
+        }
+    </style>
+
+    <style>
+        td:nth-child(2),
+        td:nth-child(3),
+        th.last {
+            padding-left: 60px;
+        }
+        th.banner {
+            padding-left: 60px;
+        }
+    </style>
+    
+    <table>
+        <thead>
+            <th>Student name</th>
+            <th></th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Nicholas</td>
+                <td>Lee</td>
+            </tr>
+            <tr>
+                <td>Luis</td>
+                <td>Octavo</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

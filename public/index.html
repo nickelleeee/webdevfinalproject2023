@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+        crossorigin="anonymous"
+        referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+    <script src="./js/brand.js" defer></script>
+    <script src="/socket.io/socket.io.js" defer></script>
+    <script>
+        $(document).ready(function () {
+
+            // Check for click events on the navbar burger icon
+            $(".navbar-burger").click(function () {
+
+                // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                $(".navbar-burger").toggleClass("is-active");
+                $(".navbar-menu").toggleClass("is-active");
+
+            });
+        });
+    </script>
+
+</head>
+
+<body>
+    <nav class="navbar is-info" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+          <a class="navbar-item">
+            <img id="navbarBrand" src="" alt="logo">
+          </a>
+          <a class="navbar-item">Welcome to Chat!</a>
+          <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false"
+          data-target="project-menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+        <div id="project-menu" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="group_members.html">Group Members</a>
+            </div>
+        </div>
+    </nav>
+    <section class="hero is-link is-fullheight-with-navbar">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <p class="title">
+                    Welcome to our app, please enter your username!
+                </p>
+                <div id="index-form">
+                    <form action="chat.html">
+                        <div class="field">
+                            <div class="control has-icons-left is-centered" style="width: 55%; margin: auto;">
+                                <input class="input is-info"
+                                    type="text" name="user"
+                                    id="user" placeholder="Enter username here!"
+                                    required>
+                                <span class="icon is-small is-left">
+                                    <i class="fa-solid fa-user"></i>
+                                </span>
+                            </div>
+                        </div>
+                        <div>
+                            <button class="button" type="submit">Join!</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>

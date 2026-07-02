@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/whiteboard.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.3.min.js"></script>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js" defer></script>
+    <script src="./socket.io/socket.io.js" defer></script>
+    <script type="text/javascript"src="./js/main.js" defer></script>
+    <script type="text/javascript"src="./js/whiteboard.js" defer></script>
+    <script src="./js/brand.js" defer></script>
+    <script>
+        $(document).ready(function () {
+
+            // Check for click events on the navbar burger icon
+            $(".navbar-burger").click(function () {
+
+                // Toggle the "is-active" class on both the "navbar-burger" and the "navbar-menu"
+                $(".navbar-burger").toggleClass("is-active");
+                $(".navbar-menu").toggleClass("is-active");
+
+            });
+        });
+    </script>
+</head>
+<body>
+    <!-- Navbar Here -->
+    <nav class="navbar is-info" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+          <a class="navbar-item">
+            <img id="navbarBrand" src="" alt="logo">
+          </a>
+          <!-- <a class="navbar-item">Whiteboard Mint</a> -->
+          <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" 
+          data-target="project-menu">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+          </a>
+        </div>
+        <div id="project-menu" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="index.html">Back to main page</a>
+                <a class="navbar-item" href="group_members.html">Group Members</a>
+                <!-- <a class="navbar-item" href="high_scores.html">High Scores</a> -->
+            </div>
+        </div>
+    </nav><br>
+    <!-- Columns -->
+    <div class="columns">
+        <div class="column">
+            <!-- Whiteboard -->
+            <div class="canvasBG">
+                <canvas id="whiteboard"></canvas>
+            </div>
+            
+            <!-- Toolset -->
+            <div id="toolset">
+                <div class="box has-text-centered">
+                    <button onclick="changeStrokeColor('#363636')" class="button is-rounded is-dark"></button>
+                    <button onclick="changeStrokeColor('#48c78e')" class="button is-rounded is-success"></button>
+                    <button onclick="changeStrokeColor('#3e8ed0')" class="button is-rounded is-info"></button>
+                    <!-- <button onclick="changeStrokeColor('purple')" class="button is-rounded is-link"></button> -->
+                    <button onclick="changeStrokeColor('#ffe08a')" class="button is-rounded is-warning"></button>
+                    <button onclick="changeStrokeColor('#f14668')" class="button is-rounded is-danger"></button>
+                </div>
+                <div class="box has-text-centered">
+                    <button onclick="clearCanvas()" class="button is-rounded is-danger">Clear</button>
+                    <button onclick="downloadCanvas()" class="button is-rounded is-success">Save as PNG</button>
+                </div>
+            </div>
+        </div>
+        <div class="column" id="chatSide">
+            <!-- Chat container -->
+            <div id="chat-div" class="container">
+                <!-- Messages box -->
+                <div id="chat-box" class="box chatDiv is-scrollable"></div>
+            </div>
+            <form id="message-form">
+                <!-- User message form -->
+                <input id="messageInput" 
+                type="text" class="input" 
+                placeholder="Enter messages here..."
+                autocomplete="off" required>
+            </form>
+        </div>
+    </div>
+    <div id="app">
+    </div>
+    
+</body>
+</html>

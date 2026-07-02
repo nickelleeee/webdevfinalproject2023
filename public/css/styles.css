@@ -1,0 +1,47 @@
+.chatDiv {
+    height: 80vh;
+    max-height: 100%;
+    max-width: 100%;
+    overflow:auto;
+}
+
+#chatSide.column {
+    border-style: solid;
+    margin: 30px;
+    border-radius: 10px;
+    
+}
+
+html, body { 
+    background-color: aliceblue;
+    margin: 0; 
+    height: 100%; 
+    overflow: hidden;
+    font-size: medium;
+    font-weight: 400;
+}
+
+.message.is-info .message-header {
+    background-color: gray;
+    color: #fff;
+}
+
+.message.is-info .message-body {
+    color: black;
+}
+
+.message {
+    border-width: 3px;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+.navbar.is-dark {
+    display: flex;
+    justify-content: center;
+}
+
+.navbar.is-dark .navbar-start > .navbar-item {
+    color: #fff;
+    font-size: medium;
+}

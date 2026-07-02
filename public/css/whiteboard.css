@@ -1,0 +1,73 @@
+h1 {
+    font-size: x-large;
+    font-weight: bold;
+}
+
+p {
+    font-size: medium;
+}
+
+#whiteboard {
+    /* Centering parameters */
+    /*
+    padding-left: 0;
+    padding-right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    */
+
+    /* Bulma correction CSS */
+    margin: 20px;
+
+    /* Dimensions */
+    height: auto;
+    width: auto;
+    border-radius: 10px;
+    border-style: solid;
+
+    position: relative;
+
+}
+
+#toolset {
+    width: 550px;
+    margin: auto;
+    
+    padding: 10px;
+    border-radius: 10px;
+    border-style: solid; 
+    background-color: #808080;
+    
+}
+
+.box {
+    background-color: aliceblue;
+}
+
+.column {
+    float: left;
+    padding: 10px;
+
+    /* Debug 
+    border-style: dashed;
+    */
+}
+  
+.left {
+    width: 75%;
+    
+}
+
+.right {
+    width: 25%;
+    
+}
+
+/* Clear floats after the columns */
+.row:after {
+    content: "";
+    display: table;
+    clear: both;
+    margin: 10px;
+}
